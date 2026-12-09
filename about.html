@@ -1,83 +1,222 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About — RNR Forwarding Ltd</title>
-  <meta name="description" content="Founded in 2022 by Robert Mwaniki, RNR Forwarding Ltd combines customs expertise, technology, and a global network to simplify logistics for Kenyan businesses.">
+  <meta name="description" content="Founded in May 2022 by Robert Mwaniki, RNR Forwarding Ltd is a licensed customs clearance agent in Nairobi combining regulatory expertise with a director-led desk.">
   <link rel="canonical" href="https://rnrforwardingltd.co.ke/about.html">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B1F3A'/%3E%3Ctext x='50' y='72' font-family='Arial' font-size='60' fill='%23fff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About — RNR Forwarding Ltd">
+  <meta property="og:description" content="Founded 2022. Licensed customs agent. Director-led desk, one file per shipment.">
+  <meta property="og:url" content="https://rnrforwardingltd.co.ke/about.html">
+  <meta property="og:image" content="https://rnrforwardingltd.co.ke/og-image.png">
+  <meta name="theme-color" content="#0A1327">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="/" class="logo-link" aria-label="RNR Forwarding home"><img src="logo.png" alt="RNR Forwarding Limited" class="logo-img" width="120" height="60"></a>
-      <nav class="main-nav" id="main-nav" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="/">Home</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="about.html" aria-current="page">About</a></li>
-          <li><a href="tracking.html">Tracking</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+
+  <header class="site-header" id="header">
+    <div class="site-header__inner">
+      <a class="brand" href="/" aria-label="RNR Forwarding Limited, home">
+        <span class="brand__mark">
+          <img class="brand__logo brand__logo--dark" src="logo.png" alt="" width="303" height="177" fetchpriority="high">
+          <img class="brand__logo brand__logo--light" src="logo-light.png" alt="" width="303" height="177" fetchpriority="high">
+        </span>
+        <span class="brand__div" aria-hidden="true"></span>
+        <span class="brand__desc">Clearing &amp;<br>forwarding</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li><a class="nav__link" href="services.html">Services</a></li>
+          <li><a class="nav__link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav__link" href="faq.html">FAQ</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
         </ul>
       </nav>
-      <a href="contact.html" class="btn btn--primary nav-cta">Request a Quote</a>
-      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+      <div class="header__actions">
+        <a class="header__tel" href="tel:+254722522707">0722 522 707</a>
+        <a class="btn header__quote" href="contact.html">Request a quote</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="/" style="--i:0"><span class="mobile-nav__num">01</span>Home</a></li>
+      <li><a class="mobile-nav__link" href="services.html" style="--i:1"><span class="mobile-nav__num">02</span>Services</a></li>
+      <li><a class="mobile-nav__link" href="about.html" style="--i:2"><span class="mobile-nav__num">03</span>About</a></li>
+      <li><a class="mobile-nav__link" href="faq.html" style="--i:3"><span class="mobile-nav__num">04</span>FAQ</a></li>
+      <li><a class="mobile-nav__link" href="contact.html" style="--i:4"><span class="mobile-nav__num">05</span>Contact</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a href="tel:+254722522707">0722 522 707</a>
+      <a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a>
+      <span>Woodtimes Building · Godown 1 &amp; 7 · Nairobi</span>
+    </div>
+  </nav>
+
   <main id="main">
     <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">About RNR</p>
-        <h1>Built on expertise. Driven by technology.</h1>
-        <p class="page-hero-sub">RNR Forwarding Limited was founded in May 2022 by Robert Mwaniki, a licensed clearing and forwarding professional. We exist to remove friction from Kenyan trade.</p>
+      <div class="shell page-hero__inner">
+        <p class="kicker"><span>About</span> Registered 2022 · Nairobi</p>
+        <h1>Built on expertise. Driven by the desk.</h1>
+        <p class="page-hero__sub">RNR Forwarding Limited was founded in May 2022 by Robert Mwaniki, a licensed clearing and forwarding professional. We exist to remove friction from Kenyan trade.</p>
+        <ul class="page-hero__meta">
+          <li>Licensed customs agent</li>
+          <li>Director-led</li>
+          <li>Mombasa · JKIA · ICD Nairobi</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="about-story">
-          <h2>Our story</h2>
-          <p>RNR Forwarding Limited is a registered Clearing and Forwarding Company and Customs Clearance Agent under Kenyan regulations. What began as a focused customs practice has grown into a full-service logistics partner, combining deep regulatory knowledge with modern tracking technology and a customer-first approach.</p>
-          <p>We work with importers, exporters, manufacturers, and project owners who need their cargo moved without surprises. Whether it’s a routine container or a complex heavy-lift operation, the standard is the same: accurate documentation, clear communication, and controlled execution.</p>
+    <section class="band band--paper">
+      <div class="shell about-grid">
+        <div data-reveal>
+          <p class="kicker"><span>01</span> Our story</p>
+          <h2 class="h2">A focused practice, run by the person who answers the phone.</h2>
+          <div class="prose" style="margin-top:1.2rem">
+            <p>RNR Forwarding Limited is a registered clearing and forwarding company and customs clearance agent under Kenyan regulations. What began as a focused customs practice has grown into a full-service logistics partner, combining deep regulatory knowledge with a director-led desk.</p>
+            <p>We work with importers, exporters, manufacturers and project owners who need their cargo moved without surprises. Whether it is a routine container or a complex heavy-lift operation, the standard is the same: accurate documentation, clear communication, controlled execution.</p>
+            <p>We are small on purpose. It is how a shipment gets attention on a Friday afternoon when the vessel is early and the permit is late.</p>
+          </div>
+
+          <p class="kicker" style="margin-top:2.5rem"><span>02</span> Our mission</p>
+          <p style="font-size:1.1rem; color:var(--muted); max-width:52ch; margin-top:.6rem">To deliver unparalleled clearing and forwarding services by leveraging innovative technology, industry expertise and a customer-centric approach — fostering long-term partnerships and contributing to our clients' success in the global marketplace.</p>
         </div>
 
-        <div class="about-mission">
-          <h2>Our mission</h2>
-          <p>To deliver unparalleled clearing and forwarding services by leveraging innovative technology, industry expertise, and a customer-centric approach — fostering long-term partnerships and contributing to our clients’ success in the global marketplace.</p>
-        </div>
+        <div data-reveal style="--i:1">
+          <div class="principal">
+            <div class="principal__mono" aria-hidden="true">RM</div>
+            <div>
+              <p class="principal__name">Robert Mwaniki</p>
+              <p class="principal__role">Director · Licensed clearing agent</p>
+            </div>
+            <p>Robert founded RNR Forwarding Ltd in 2022 and leads the firm's clearing and forwarding operations. His expertise spans Kenyan customs procedures, port formalities and client-side logistics strategy.</p>
+          </div>
 
-        <div class="about-diff-grid">
-          <h2>What sets us apart</h2>
-          <div class="diff-card"><h3>Technology integration</h3><p>Real-time tracking, automated documentation, and seamless communication through advanced systems.</p></div>
-          <div class="diff-card"><h3>Industry expertise</h3><p>Seasoned professionals with in-depth knowledge of international trade regulations, customs procedures, and logistics best practices.</p></div>
-          <div class="diff-card"><h3>Global network</h3><p>Partners and agents worldwide, enabling cross-border and intercontinental shipments with ease.</p></div>
-          <div class="diff-card"><h3>Customer focus</h3><p>Round-the-clock support and tailored solutions designed around your specific supply chain needs.</p></div>
+          <dl class="about-facts">
+            <div>
+              <dt>Founded</dt>
+              <dd>May 2022</dd>
+            </div>
+            <div>
+              <dt>Registration</dt>
+              <dd>Licensed clearing &amp; forwarding company and customs clearance agent</dd>
+            </div>
+            <div>
+              <dt>Coverage</dt>
+              <dd>Mombasa · JKIA · ICD Nairobi · Malaba · Namanga</dd>
+            </div>
+            <div>
+              <dt>Desk hours</dt>
+              <dd>Mon–Sat 08:00–18:00 EAT · on-call for urgent releases</dd>
+            </div>
+            <div>
+              <dt>Clients</dt>
+              <dd>Importers, exporters, manufacturers, project owners</dd>
+            </div>
+          </dl>
         </div>
+      </div>
+    </section>
 
-        <div class="about-leadership">
-          <h2>Leadership</h2>
-          <p><strong>Robert Mwaniki</strong> — Director. Robert founded RNR Forwarding Ltd in 2022 and leads the firm’s clearing and forwarding operations. His expertise spans Kenyan customs procedures, port formalities, and client-side logistics strategy.</p>
+    <section class="band band--tint">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="kicker"><span>03</span> What sets us apart</p>
+          <h2 class="h2">Four things we do differently.</h2>
         </div>
+        <div class="about-grid" data-reveal style="--i:1">
+          <div class="principal">
+            <p class="principal__role" style="margin:0">01 · Technology</p>
+            <p class="principal__name">Tracking and documentation that do not depend on a phone call.</p>
+            <p>Live status on every file, automated document checks, and a shared record between you and the desk — so nothing is "with the other guy".</p>
+          </div>
+          <div class="principal">
+            <p class="principal__role" style="margin:0">02 · Expertise</p>
+            <p class="principal__name">Licensed agents who know the tariff, not just the portal.</p>
+            <p>Classification, exemptions and PVoC handled by people who have read the schedules — not by a call centre reading a script.</p>
+          </div>
+          <div class="principal">
+            <p class="principal__role" style="margin:0">03 · Network</p>
+            <p class="principal__name">Partners on both ends of the corridor.</p>
+            <p>Origin agents in Asia, Europe and the Gulf, and destination partners in Uganda, Rwanda and eastern DRC — so transit cargo is documented before it moves.</p>
+          </div>
+          <div class="principal">
+            <p class="principal__role" style="margin:0">04 · Focus</p>
+            <p class="principal__name">One desk, one file, one person.</p>
+            <p>Your file is kept by the agent who cleared it. They answer the phone. They know the shipment without looking it up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <p class="placeholder-note">Company history and leadership details are based on public information and should be verified before launch.</p>
+    <section class="band closer">
+      <div class="shell closer__inner">
+        <p class="kicker" style="justify-content:center"><span>Next step</span> Work with us</p>
+        <h2 class="closer__title">One conversation is usually enough to know if we're the right desk.</h2>
+        <p class="closer__sub">Tell us what you import, from where, and how often. We'll tell you plainly whether we can help.</p>
+        <div class="closer__actions">
+          <a class="btn btn--light" href="contact.html">Talk to the desk</a>
+          <a class="btn btn--ghost" href="services.html">See services</a>
+        </div>
+        <p class="closer__contact">
+          <a href="tel:+254722522707">0722 522 707</a>
+          <a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a>
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">RNR Forwarding Ltd</p>
-      <p class="footer-credit">Built for the long haul — <a href="https://dw33py.netlify.app" target="_blank" rel="noopener noreferrer">Dw33pY</a></p>
-      <p class="footer-copy">&copy; <span id="year"></span> RNR Forwarding Ltd. All rights reserved.</p>
+    <div class="shell">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="footer__logo" src="logo-light.png" alt="RNR Forwarding Limited" width="104" height="61" loading="lazy">
+          <p class="footer__blurb">Licensed clearing and forwarding company and customs clearance agent. Nairobi, Kenya. Registered 2022.</p>
+        </div>
+        <div class="footer__col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html#customs">Customs clearance</a></li>
+            <li><a href="services.html#sea">Sea freight</a></li>
+            <li><a href="services.html#air">Air freight</a></li>
+            <li><a href="services.html#warehousing">Warehousing</a></li>
+            <li><a href="services.html#project">Project cargo</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Reach us</h3>
+          <ul>
+            <li><a href="tel:+254722522707">0722 522 707</a></li>
+            <li><a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a></li>
+            <li><address>Woodtimes Building<br>Godown 1 &amp; 7<br>Opposite Kenbro Industries<br>Nairobi, Kenya</address></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year"></span> RNR Forwarding Ltd. All rights reserved.</span>
+        <span class="footer__credit">Built for the long haul — <a href="https://dw33py.netlify.app" target="_blank" rel="noopener noreferrer">Dw33pY</a></span>
+      </div>
     </div>
   </footer>
   <script src="script.js"></script>

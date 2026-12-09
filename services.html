@@ -1,100 +1,392 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services — RNR Forwarding Ltd</title>
-  <meta name="description" content="Customs clearance, air and sea freight, warehousing, and project cargo services from RNR Forwarding Ltd, Kenya.">
+  <meta name="description" content="Customs clearance, sea freight, air freight, warehousing, project cargo and supply-chain consultancy from RNR Forwarding Ltd, Kenya.">
   <link rel="canonical" href="https://rnrforwardingltd.co.ke/services.html">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B1F3A'/%3E%3Ctext x='50' y='72' font-family='Arial' font-size='60' fill='%23fff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Services — RNR Forwarding Ltd">
+  <meta property="og:description" content="Six lines, one desk: customs clearance, sea freight, air freight, warehousing, project cargo, consultancy.">
+  <meta property="og:url" content="https://rnrforwardingltd.co.ke/services.html">
+  <meta property="og:image" content="https://rnrforwardingltd.co.ke/og-image.png">
+  <meta name="theme-color" content="#0A1327">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="/" class="logo-link" aria-label="RNR Forwarding home"><img src="logo.png" alt="RNR Forwarding Limited" class="logo-img" width="120" height="60"></a>
-      <nav class="main-nav" id="main-nav" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="/">Home</a></li>
-          <li><a href="services.html" aria-current="page">Services</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="tracking.html">Tracking</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+
+  <header class="site-header" id="header">
+    <div class="site-header__inner">
+      <a class="brand" href="/" aria-label="RNR Forwarding Limited, home">
+        <span class="brand__mark">
+          <img class="brand__logo brand__logo--dark" src="logo.png" alt="" width="303" height="177" fetchpriority="high">
+          <img class="brand__logo brand__logo--light" src="logo-light.png" alt="" width="303" height="177" fetchpriority="high">
+        </span>
+        <span class="brand__div" aria-hidden="true"></span>
+        <span class="brand__desc">Clearing &amp;<br>forwarding</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li><a class="nav__link" href="services.html" aria-current="page">Services</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="faq.html">FAQ</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
         </ul>
       </nav>
-      <a href="contact.html" class="btn btn--primary nav-cta">Request a Quote</a>
-      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+      <div class="header__actions">
+        <a class="header__tel" href="tel:+254722522707">0722 522 707</a>
+        <a class="btn header__quote" href="contact.html">Request a quote</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <ul class="mobile-nav__list">
+      <li><a class="mobile-nav__link" href="/" style="--i:0"><span class="mobile-nav__num">01</span>Home</a></li>
+      <li><a class="mobile-nav__link" href="services.html" style="--i:1"><span class="mobile-nav__num">02</span>Services</a></li>
+      <li><a class="mobile-nav__link" href="about.html" style="--i:2"><span class="mobile-nav__num">03</span>About</a></li>
+      <li><a class="mobile-nav__link" href="faq.html" style="--i:3"><span class="mobile-nav__num">04</span>FAQ</a></li>
+      <li><a class="mobile-nav__link" href="contact.html" style="--i:4"><span class="mobile-nav__num">05</span>Contact</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a href="tel:+254722522707">0722 522 707</a>
+      <a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a>
+      <span>Woodtimes Building · Godown 1 &amp; 7 · Nairobi</span>
+    </div>
+  </nav>
+
   <main id="main">
     <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">Services</p>
+      <div class="shell page-hero__inner">
+        <p class="kicker"><span>Services</span> Six lines, one desk</p>
         <h1>Logistics that move at the speed of your business.</h1>
-        <p class="page-hero-sub">From a single pallet to a full project cargo operation, RNR manages the complexity, documentation, and handoffs — so your goods keep moving.</p>
+        <p class="page-hero__sub">From a single pallet to a full project cargo operation, RNR manages the complexity, documentation and handoffs — so your goods keep moving.</p>
+        <ul class="page-hero__meta">
+          <li>Licensed agent</li>
+          <li>Mombasa · JKIA · ICD</li>
+          <li>Director-led</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="service-detail">
-          <div class="service-detail-head"><span class="service-icon">01</span><h2>Customs Clearance</h2></div>
-          <p>Licensed clearing and forwarding under Kenyan regulations. We manage import and export declarations, duty and tax computation, and KRA liaison to ensure fast, compliant release of your goods. Our team stays current with ICMS and SIMBA portal requirements, KEBS standards, and port formalities.</p>
-          <ul class="service-list">
-            <li>Import and export customs declarations</li>
-            <li>Duty and VAT computation and payment</li>
-            <li>KRA and KEBS compliance support</li>
-            <li>Port and CFS formalities</li>
-          </ul>
+    <div class="subnav" aria-label="Services sections">
+      <div class="shell subnav__inner">
+        <a href="#customs">Customs clearance</a>
+        <a href="#sea">Sea freight</a>
+        <a href="#air">Air freight</a>
+        <a href="#warehousing">Warehousing</a>
+        <a href="#project">Project cargo</a>
+        <a href="#consultancy">Consultancy</a>
+      </div>
+    </div>
+
+    <section class="band band--paper">
+      <div class="shell">
+
+        <article class="svc" id="customs">
+          <div>
+            <span class="svc__num">01</span>
+            <h2 class="svc__title">Customs clearance</h2>
+          </div>
+          <div>
+            <p class="svc__lead">Import and export entries, classification, and the paperwork that decides whether your cargo moves on release day.</p>
+            <div class="svc__body">
+              <p>We lodge your entry before the vessel berths. That single sequence — classify, permit, lodge, then wait for arrival — is the difference between a box that clears in two days and one that sits in the terminal for two weeks.</p>
+              <p>We work directly in iCMS, manage KEBS PVoC, and handle exemptions and refund claims where they apply.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>Import and export entries</li>
+                  <li>HS classification</li>
+                  <li>Duty and VAT computation</li>
+                  <li>KEBS PVoC coordination</li>
+                  <li>Exemptions and refunds</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Typical documents</h4>
+                <ul>
+                  <li>Import Declaration Form</li>
+                  <li>Commercial invoice</li>
+                  <li>Packing list</li>
+                  <li>Bill of lading / airway bill</li>
+                  <li>Certificate of origin</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" id="sea">
+          <div>
+            <span class="svc__num">02</span>
+            <h2 class="svc__title">Sea freight</h2>
+          </div>
+          <div>
+            <p class="svc__lead">FCL and LCL through Mombasa, with onward haulage to Nairobi, the ICD and the hinterland.</p>
+            <div class="svc__body">
+              <p>Full containers or consolidated cargo, we arrange the booking, the bill of lading, the port handling and the road leg. Transit cargo to Uganda, Rwanda and eastern DRC is documented and escorted through Malaba or Namanga.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>FCL and LCL bookings</li>
+                  <li>Consolidation / deconsolidation</li>
+                  <li>Port handling and terminal charges</li>
+                  <li>Inland haulage to ICD Nairobi</li>
+                  <li>Transit documentation (Malaba, Namanga)</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Best for</h4>
+                <ul>
+                  <li>Regular importers</li>
+                  <li>Bulk commodities</li>
+                  <li>Project materials</li>
+                  <li>Hinterland transit cargo</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" id="air">
+          <div>
+            <span class="svc__num">03</span>
+            <h2 class="svc__title">Air freight</h2>
+          </div>
+          <div>
+            <p class="svc__lead">Time-critical cargo through JKIA — consolidation, clearance and delivery to your door.</p>
+            <div class="svc__body">
+              <p>For spare parts, samples, perishables and anything that cannot wait for a vessel. We handle the airway bill, customs entry, and the last-mile delivery so the shipment lands when you need it.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>Air freight booking</li>
+                  <li>Consolidation at origin</li>
+                  <li>Airway bill handling</li>
+                  <li>JKIA customs entry</li>
+                  <li>Door delivery in Nairobi</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Best for</h4>
+                <ul>
+                  <li>Urgent spare parts</li>
+                  <li>Samples and prototypes</li>
+                  <li>Perishables</li>
+                  <li>High-value, low-volume cargo</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" id="warehousing">
+          <div>
+            <span class="svc__num">04</span>
+            <h2 class="svc__title">Warehousing &amp; distribution</h2>
+          </div>
+          <div>
+            <p class="svc__lead">Secure godown storage in Nairobi with handling, labelling, packaging and last-mile distribution.</p>
+            <div class="svc__body">
+              <p>Short-term or long-term, we hold your cargo in a controlled godown and release it on your instruction. Handling, repacking, labelling and dispatch to your customers are coordinated from the same desk.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>Bonded and general storage</li>
+                  <li>Inventory reporting</li>
+                  <li>Repacking and labelling</li>
+                  <li>Dispatch and last-mile delivery</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Best for</h4>
+                <ul>
+                  <li>Importers who distribute locally</li>
+                  <li>Seasonal stock</li>
+                  <li>Consolidated deliveries</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" id="project">
+          <div>
+            <span class="svc__num">05</span>
+            <h2 class="svc__title">Project &amp; heavy cargo</h2>
+          </div>
+          <div>
+            <p class="svc__lead">Out-of-gauge, heavy-lift and multi-consignment projects planned around the route, not the paperwork.</p>
+            <div class="svc__body">
+              <p>Generators, transformers, plant equipment, modular builds. We survey the route, secure permits, coordinate crane and low-bed capacity, and supervise the move from vessel to site.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>Route survey and permits</li>
+                  <li>Heavy-lift and out-of-gauge handling</li>
+                  <li>Crane and low-bed coordination</li>
+                  <li>Site delivery supervision</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Best for</h4>
+                <ul>
+                  <li>Energy and infrastructure projects</li>
+                  <li>Manufacturing plant moves</li>
+                  <li>Mining and construction equipment</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc" id="consultancy">
+          <div>
+            <span class="svc__num">06</span>
+            <h2 class="svc__title">Supply-chain consultancy</h2>
+          </div>
+          <div>
+            <p class="svc__lead">Landed-cost modelling, tariff strategy and documentation review for importers who ship often.</p>
+            <div class="svc__body">
+              <p>If you ship regularly, the savings are rarely in the freight rate — they are in the classification, the structure of the invoice, and the timing of the entry. We review your current flow and model the landed cost before you commit to the next order.</p>
+            </div>
+            <div class="svc__cols">
+              <div class="svc__block">
+                <h4>Included</h4>
+                <ul>
+                  <li>Landed-cost modelling</li>
+                  <li>Tariff and HS code review</li>
+                  <li>Invoice and documentation audit</li>
+                  <li>Process design for regular importers</li>
+                </ul>
+              </div>
+              <div class="svc__block">
+                <h4>Best for</h4>
+                <ul>
+                  <li>Importers with monthly volume</li>
+                  <li>Businesses entering the Kenyan market</li>
+                  <li>Finance and procurement teams</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="band band--tint">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="kicker"><span>Reference</span> Paperwork</p>
+          <h2 class="h2">The documents that decide the timeline.</h2>
         </div>
-        <div class="service-detail">
-          <div class="service-detail-head"><span class="service-icon">02</span><h2>Air & Sea Freight</h2></div>
-          <p>We arrange import and export forwarding by air and ocean, including less-than-container-load (LCL) consolidation and full-container-load (FCL) bookings. Our partner network and carrier relationships give you flexible routing, competitive rates, and reliable transit times.</p>
-          <ul class="service-list">
-            <li>LCL and FCL ocean freight</li>
-            <li>Air freight and express options</li>
-            <li>Consolidation and deconsolidation</li>
-            <li>Door-to-door and port-to-door delivery</li>
-          </ul>
+        <dl class="doc-table" data-reveal style="--i:1">
+          <div class="doc-table__row">
+            <dt>Import Declaration Form (IDF)</dt>
+            <dd>Filed through the Kenya Trade Network Agency before the cargo arrives. Without it, the entry cannot be lodged.</dd>
+          </div>
+          <div class="doc-table__row">
+            <dt>Bill of lading / airway bill</dt>
+            <dd>Issued by the carrier. Must match the invoice and packing list exactly — any mismatch is a query at the desk.</dd>
+          </div>
+          <div class="doc-table__row">
+            <dt>Commercial invoice</dt>
+            <dd>Declared value drives duty. Under- or over-declaration both trigger queries and delay release.</dd>
+          </div>
+          <div class="doc-table__row">
+            <dt>Packing list</dt>
+            <dd>Item-level description, quantities, weights. Used for inspection planning and KEBS verification.</dd>
+          </div>
+          <div class="doc-table__row">
+            <dt>Certificate of Conformity (PVoC)</dt>
+            <dd>Issued by an accredited pre-export verification body for regulated products. Missing it triggers a 15% CIF penalty at port.</dd>
+          </div>
+          <div class="doc-table__row">
+            <dt>Certificate of origin</dt>
+            <dd>Required where preferential tariff treatment applies (e.g. EAC, COMESA, AGOA).</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band closer">
+      <div class="shell closer__inner">
+        <p class="kicker" style="justify-content:center"><span>Next step</span> Discuss your shipment</p>
+        <h2 class="closer__title">Tell us what you're shipping. We'll come back with a plan.</h2>
+        <p class="closer__sub">Landed cost, timeline, and the documents we'll need — in one reply.</p>
+        <div class="closer__actions">
+          <a class="btn btn--light" href="contact.html">Request a quote</a>
+          <a class="btn btn--ghost" href="faq.html">Read the FAQ</a>
         </div>
-        <div class="service-detail">
-          <div class="service-detail-head"><span class="service-icon">03</span><h2>Warehousing & Distribution</h2></div>
-          <p>Secure godown storage and inland distribution from Mombasa to Nairobi and beyond. We provide short-term and long-term storage, inventory handling, and last-mile delivery coordination for your cargo.</p>
-          <ul class="service-list">
-            <li>Bonded and general warehousing</li>
-            <li>Inventory management and reporting</li>
-            <li>Inland transport and distribution</li>
-            <li>Order fulfilment support</li>
-          </ul>
-        </div>
-        <div class="service-detail">
-          <div class="service-detail-head"><span class="service-icon">04</span><h2>Project Cargo</h2></div>
-          <p>Oversized, heavy-lift, and time-critical shipments managed with route surveys, specialised equipment, and end-to-end coordination. We plan the move, secure the permits, and supervise the execution.</p>
-          <ul class="service-list">
-            <li>Heavy-lift and out-of-gauge cargo</li>
-            <li>Route surveys and permits</li>
-            <li>Specialised handling and equipment</li>
-            <li>End-to-end project coordination</li>
-          </ul>
-        </div>
-        <p class="placeholder-note">Service scopes and SLAs are placeholders — replace with your exact operational capabilities before launch.</p>
-        <a href="contact.html" class="btn btn--primary" style="margin-top:1.5rem;">Discuss your shipment</a>
+        <p class="closer__contact">
+          <a href="tel:+254722522707">0722 522 707</a>
+          <a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a>
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">RNR Forwarding Ltd</p>
-      <p class="footer-credit">Precision in every handoff — <a href="https://dw33py.netlify.app" target="_blank" rel="noopener noreferrer">Dw33pY</a></p>
-      <p class="footer-copy">&copy; <span id="year"></span> RNR Forwarding Ltd. All rights reserved.</p>
+    <div class="shell">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="footer__logo" src="logo-light.png" alt="RNR Forwarding Limited" width="104" height="61" loading="lazy">
+          <p class="footer__blurb">Licensed clearing and forwarding company and customs clearance agent. Nairobi, Kenya. Registered 2022.</p>
+        </div>
+        <div class="footer__col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html#customs">Customs clearance</a></li>
+            <li><a href="services.html#sea">Sea freight</a></li>
+            <li><a href="services.html#air">Air freight</a></li>
+            <li><a href="services.html#warehousing">Warehousing</a></li>
+            <li><a href="services.html#project">Project cargo</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Reach us</h3>
+          <ul>
+            <li><a href="tel:+254722522707">0722 522 707</a></li>
+            <li><a href="mailto:info@rnrforwardingltd.co.ke">info@rnrforwardingltd.co.ke</a></li>
+            <li><address>Woodtimes Building<br>Godown 1 &amp; 7<br>Opposite Kenbro Industries<br>Nairobi, Kenya</address></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year"></span> RNR Forwarding Ltd. All rights reserved.</span>
+        <span class="footer__credit">Precision in every handoff — <a href="https://dw33py.netlify.app" target="_blank" rel="noopener noreferrer">Dw33pY</a></span>
+      </div>
     </div>
   </footer>
   <script src="script.js"></script>

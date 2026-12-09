@@ -1,11 +1,11 @@
 {
   "name": "RNR Forwarding Ltd",
-  "short_name": "RNR Forwarding",
-  "description": "Clearing and forwarding services in Kenya.",
+  "short_name": "RNR",
+  "description": "Licensed clearing and forwarding company and customs clearance agent in Nairobi, Kenya.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#0B1F3A",
+  "background_color": "#F6F5F1",
+  "theme_color": "#0A1327",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }

@@ -741,7 +741,12 @@ a { color: inherit; text-decoration: none; }
 /* Draw-on animation: the route is drawn once the plate enters view */
 .map-route { stroke-dasharray: 1; stroke-dashoffset: 1; }
 .corridor__plate.is-in .map-route { animation: draw-route 2.4s var(--ease) forwards; }
-.corridor__plate.is-in .map-route--spur { animation: none; stroke-dashoffset: 0; stroke-dasharray: 6 7; opacity: 0; animation: spur-in 1s var(--ease) 1.5s forwards; }
+.corridor__plate.is-in .map-route--spur {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 6 7;
+  opacity: 0;
+  animation: spur-in 1s var(--ease) 1.5s forwards;
+}
 .map-nodes, .map-labels { opacity: 0; }
 .corridor__plate.is-in .map-nodes { animation: fade-in .8s var(--ease) 1.1s forwards; }
 .corridor__plate.is-in .map-labels { animation: fade-in 1s var(--ease) 1.5s forwards; }
@@ -1125,3 +1130,5 @@ a { color: inherit; text-decoration: none; }
   .map-country-label { display: none; }
   .map-node { stroke-width: 2.6; }
 }
+.map-labels text { font-size: 13px; }
+.map-labels text.map-label--major { font-size: 15px; }
