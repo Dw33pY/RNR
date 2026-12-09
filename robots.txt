@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rnrforwardingltd.co.ke/sitemap.xml
