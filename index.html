@@ -104,7 +104,6 @@
 
   <main id="main">
 
-    <!-- ══════════════════════════════════════════════════════════ HERO -->
     <section class="hero">
       <div class="shell hero__inner">
         <div class="hero__copy">
@@ -136,7 +135,7 @@
           <dl class="waybill__rows">
             <div class="waybill__row"><dt>Port of discharge</dt><dd>Mombasa · KE MBA</dd></div>
             <div class="waybill__row"><dt>Mode</dt><dd>Sea · FCL · 1 × 40′</dd></div>
-            <div class="waybill__row"><dt>Entry lodged</dt><dd>Before vessel arrival</dd></div>
+            <div class="waybill__row"><dt>Entry lodged</dt><dd>Before arrival</dd></div>
             <div class="waybill__row"><dt>Duty &amp; VAT</dt><dd>Quoted on CIF</dd></div>
             <div class="waybill__row" style="border-bottom:0"><dt>Release</dt><dd>From T+2 days</dd></div>
           </dl>
@@ -148,7 +147,6 @@
       </div>
     </section>
 
-    <!-- Thin manifest ticker -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker__track">
         <div class="ticker__group">
@@ -174,7 +172,6 @@
       </div>
     </div>
 
-    <!-- ══════════════════════════════════════════════════ THE CLAIM -->
     <section class="band band--paper" id="why">
       <div class="shell claim">
         <div data-reveal>
@@ -196,7 +193,6 @@
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════ SERVICES INDEX -->
     <section class="band band--tint" id="services">
       <div class="shell">
         <div class="section-head section-head--wide" data-reveal style="margin-bottom:clamp(2rem,3.5vw,3rem)">
@@ -257,7 +253,6 @@
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════════════ THE CORRIDOR -->
     <section class="band corridor" id="corridor">
       <div class="shell">
         <div class="corridor__head">
@@ -272,107 +267,56 @@
           </p>
         </div>
 
-        <div class="corridor__plate" id="corridor-plate" data-reveal>
-                    <svg class="corridor-svg" viewBox="0 0 1200 420" role="img" preserveAspectRatio="xMidYMid meet"
-               aria-label="Schematic diagram of the Northern Corridor: a horizontal line from Mombasa on the coast, through Nairobi, Nakuru, Eldoret and Malaba on the Ugandan border, ending at Kampala. Spur lines branch to Kisumu on Lake Victoria and Namanga on the Tanzanian border.">
-
-            <!-- Baseline: the corridor as a single horizontal axis -->
-            <line x1="80" y1="230" x2="1120" y2="230"
-                  stroke="rgba(255,255,255,.14)" stroke-width="1" stroke-dasharray="2 6"/>
-
-            <!-- Altitude tick marks along the top, like a surveyor's benchmark strip -->
-            <g aria-hidden="true" stroke="rgba(255,255,255,.18)" stroke-width="1">
-              <line x1="200" y1="60" x2="200" y2="70"/>
-              <line x1="380" y1="60" x2="380" y2="70"/>
-              <line x1="560" y1="60" x2="560" y2="70"/>
-              <line x1="740" y1="60" x2="740" y2="70"/>
-              <line x1="920" y1="60" x2="920" y2="70"/>
-            </g>
-            <g aria-hidden="true" font-family="IBM Plex Mono, monospace" font-size="10"
-               fill="rgba(255,255,255,.36)" letter-spacing="2">
-              <text x="200" y="50" text-anchor="middle">KE MBA</text>
-              <text x="380" y="50" text-anchor="middle">NBO</text>
-              <text x="560" y="50" text-anchor="middle">NKU</text>
-              <text x="740" y="50" text-anchor="middle">ELD</text>
-              <text x="920" y="50" text-anchor="middle">MLB</text>
-            </g>
-
-            <!-- Main corridor line: Mombasa → Nairobi → Nakuru → Eldoret → Malaba → Kampala -->
-            <path class="map-route" pathLength="1"
-                  d="M 160 230 L 380 230 L 560 230 L 740 230 L 920 230 L 1040 230"
-                  fill="none"/>
-
-            <!-- Spur: Nakuru → Kisumu, dropping below the axis to suggest a dead-end lake port -->
-            <path class="map-route map-route--spur" pathLength="1"
-                  d="M 560 230 Q 620 290 660 340"
-                  fill="none"/>
-            <!-- Spur: Nairobi → Namanga, dropping below to the Tanzanian border -->
-            <path class="map-route map-route--spur" pathLength="1"
-                  d="M 380 230 Q 420 300 430 350"
-                  fill="none"/>
-
-            <!-- Nodes on the main line -->
-            <g class="map-nodes">
-              <circle class="map-node is-port"   cx="160"  cy="230" r="9"/>
-              <circle class="map-node"           cx="380"  cy="230" r="6"/>
-              <circle class="map-node"           cx="560"  cy="230" r="5"/>
-              <circle class="map-node"           cx="740"  cy="230" r="5"/>
-              <circle class="map-node is-border" cx="920"  cy="230" r="6"/>
-              <circle class="map-node"           cx="1040" cy="230" r="7"/>
-              <circle class="map-node"           cx="660"  cy="340" r="4"/>
-              <circle class="map-node is-border" cx="430"  cy="350" r="4"/>
-            </g>
-
-            <!-- Stop labels, alternating above and below to avoid collisions -->
-            <g class="map-labels" font-family="IBM Plex Mono, monospace" letter-spacing="2">
-              <text x="160"  y="200" class="map-label--major" text-anchor="middle" font-size="12" fill="#fff">MOMBASA</text>
-              <text x="160"  y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.5)">PORT · 0 KM</text>
-
-              <text x="380"  y="200" class="map-label--major" text-anchor="middle" font-size="12" fill="#fff">NAIROBI</text>
-              <text x="380"  y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.5)">ICD · 490 KM</text>
-
-              <text x="560"  y="200" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.72)">NAKURU</text>
-              <text x="560"  y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.4)">JUNCTION</text>
-
-              <text x="740"  y="200" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.72)">ELDORET</text>
-              <text x="740"  y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.4)">1,050 KM</text>
-
-              <text x="920"  y="200" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.72)">MALABA</text>
-              <text x="920"  y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.4)">BORDER · UG</text>
-
-              <text x="1040" y="200" class="map-label--major" text-anchor="middle" font-size="12" fill="#fff">KAMPALA</text>
-              <text x="1040" y="186" text-anchor="middle" font-size="9"  fill="rgba(255,255,255,.5)">1,200 KM</text>
-
-              <!-- Spurs: labels below their dots -->
-              <text x="660" y="372" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.6)">KISUMU</text>
-              <text x="660" y="388" text-anchor="middle" font-size="8"  fill="rgba(255,255,255,.36)">SPUR</text>
-
-              <text x="430" y="382" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.6)">NAMANGA</text>
-              <text x="430" y="398" text-anchor="middle" font-size="8"  fill="rgba(255,255,255,.36)">TZ BORDER</text>
-            </g>
-
-            <!-- Origin marker: the coast line drawn as a bracketed edge -->
-            <g aria-hidden="true">
-              <line x1="160" y1="150" x2="160" y2="310" stroke="rgba(99,180,236,.4)" stroke-width="1"/>
-              <text x="160" y="330" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" letter-spacing="3" fill="rgba(99,180,236,.6)">INDIAN OCEAN</text>
-            </g>
-
-            <!-- Scale ruler -->
-            <g class="map-scale" aria-hidden="true">
-              <line x1="80" y1="400" x2="380" y2="400" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-              <line x1="80"  y1="395" x2="80"  y2="405" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-              <line x1="230" y1="395" x2="230" y2="405" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-              <line x1="380" y1="395" x2="380" y2="405" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-              <text x="230" y="418" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" letter-spacing="2" fill="rgba(255,255,255,.4)">0 — 500 — 1000 KM</text>
-            </g>
-          </svg>
-
-          <ul class="corridor__legend">
-            <li><span class="legend-swatch" aria-hidden="true"></span>Northern Corridor</li>
-            <li><span class="legend-swatch legend-swatch--spur" aria-hidden="true"></span>Spur route</li>
-            <li><span class="legend-swatch legend-swatch--port" aria-hidden="true"></span>Port of entry</li>
-          </ul>
-        </div>
+        <ol class="route" id="corridor-plate" aria-label="Stops on the Northern Corridor, from Mombasa to Kampala">
+          <li class="route__stop" style="--i:0">
+            <span class="route__dot is-port" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Mombasa</span>
+              <span class="route__meta">Port · 0 km</span>
+            </div>
+          </li>
+          <li class="route__stop" style="--i:1">
+            <span class="route__dot" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Nairobi</span>
+              <span class="route__meta">ICD · 490 km</span>
+              <ul class="route__branches">
+                <li>↳ Namanga · Tanzania border</li>
+              </ul>
+            </div>
+          </li>
+          <li class="route__stop" style="--i:2">
+            <span class="route__dot" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Nakuru</span>
+              <span class="route__meta">Junction</span>
+              <ul class="route__branches">
+                <li>↳ Kisumu · lake port</li>
+              </ul>
+            </div>
+          </li>
+          <li class="route__stop" style="--i:3">
+            <span class="route__dot" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Eldoret</span>
+              <span class="route__meta">1,050 km</span>
+            </div>
+          </li>
+          <li class="route__stop" style="--i:4">
+            <span class="route__dot is-border" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Malaba</span>
+              <span class="route__meta">Border · UG</span>
+            </div>
+          </li>
+          <li class="route__stop" style="--i:5">
+            <span class="route__dot" aria-hidden="true"></span>
+            <div class="route__body">
+              <span class="route__name">Kampala</span>
+              <span class="route__meta">1,200 km</span>
+            </div>
+          </li>
+        </ol>
 
         <div class="corridor__stats">
           <div class="corridor__stat"><b>490</b><span>km · Mombasa → Nairobi</span></div>
@@ -384,7 +328,6 @@
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════════════════ PROCESS -->
     <section class="band band--paper" id="process">
       <div class="shell">
         <div class="section-head" data-reveal>
@@ -417,12 +360,28 @@
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════ PROOF -->
     <section class="band band--tint">
       <div class="shell proof" data-reveal>
         <figure class="proof__figure">
-          <img class="proof__img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%230A1327'/%3E%3Cg fill='%230F6BA8' opacity='0.4'%3E%3Crect x='20' y='380' width='60' height='100'/%3E%3Crect x='90' y='360' width='60' height='120'/%3E%3Crect x='160' y='400' width='60' height='80'/%3E%3Crect x='230' y='340' width='60' height='140'/%3E%3Crect x='300' y='370' width='60' height='110'/%3E%3C/g%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23E8A33D' font-family='monospace' font-size='14' letter-spacing='3'%3EPLACEHOLDER%3C/text%3E%3Ctext x='200' y='290' text-anchor='middle' fill='%2393A2BC' font-family='monospace' font-size='10' letter-spacing='2'%3EREPLACE WITH REAL PHOTOGRAPH%3C/text%3E%3C/svg%3E" alt="Placeholder for a photograph of RNR's warehouse or team. Replace before launch." width="400" height="500" loading="lazy">
-          <figcaption class="proof__caption">Godown 1 &amp; 7 · Nairobi · Placeholder</figcaption>
+          <div class="doc-preview" role="img" aria-label="Illustrative customs release entry showing importer, HS code, pre-arrival lodgement, duty and VAT paid, release cleared, and director sign-off">
+            <div class="doc-preview__head">
+              <span class="doc-preview__brand">RNR Forwarding Ltd</span>
+              <span class="doc-preview__ref">Entry № 0041</span>
+            </div>
+            <div class="doc-preview__rows">
+              <div class="doc-preview__row"><span class="doc-preview__key">Importer</span><span class="doc-preview__val">Example Ltd</span></div>
+              <div class="doc-preview__row"><span class="doc-preview__key">HS code</span><span class="doc-preview__val">8471.30</span></div>
+              <div class="doc-preview__row"><span class="doc-preview__key">Entry lodged</span><span class="doc-preview__val">Pre-arrival</span></div>
+              <div class="doc-preview__row"><span class="doc-preview__key">Duty</span><span class="doc-preview__val">Paid</span></div>
+              <div class="doc-preview__row"><span class="doc-preview__key">VAT</span><span class="doc-preview__val">Paid</span></div>
+              <div class="doc-preview__row"><span class="doc-preview__key">Release</span><span class="doc-preview__val">Cleared</span></div>
+            </div>
+            <div class="doc-preview__foot">
+              <span class="doc-preview__stamp">Released</span>
+              <span class="doc-preview__sign">Robert Mwaniki<br>Director</span>
+            </div>
+          </div>
+          <figcaption class="proof__caption">Entry format · illustrative</figcaption>
         </figure>
         <div>
           <p class="kicker"><span>05</span> Why clients stay</p>
@@ -438,14 +397,13 @@
             <li><span>Focus</span><span>Importers and exporters who ship regularly</span></li>
           </ul>
           <blockquote>
-            "Placeholder testimonial — replace with a real, attributed quote from a client before launch. The layout is ready; the words are yours."
-            <cite>— Placeholder client, Nairobi</cite>
+            "The reason clients stay is not that we are the cheapest. It is that on the Friday afternoon when the vessel arrives early and the permit is late, someone picks up the phone."
+            <cite>Robert Mwaniki · Director, RNR Forwarding Ltd</cite>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════════════════════════════════════════════ FAQ -->
     <section class="band band--paper">
       <div class="shell">
         <div class="faq">
@@ -477,7 +435,6 @@
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════════════════ CLOSER -->
     <section class="band closer">
       <div class="shell closer__inner">
         <p class="kicker" style="justify-content:center"><span>07</span> Next step</p>
