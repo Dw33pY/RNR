@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /assets/
+Disallow: /_shots/
 
 Sitemap: https://rnrforwardingltd.co.ke/sitemap.xml

@@ -1097,6 +1097,8 @@ input[type="checkbox"], input[type="radio"],
   font-size: .86rem; color: var(--ink);
   border-left: 2px solid var(--azure);
 }
+.contact-block p.contact-block__alt { margin-top: .4rem; }
+.contact-block__alt .link { padding: .2rem 0; font-size: .9rem; }
 
 /* -------------------------------------------------------------- 10. forms */
 .form-card {
@@ -1149,6 +1151,9 @@ input[type="checkbox"], input[type="radio"],
   line-height: 1.5;
 }
 .form__hint svg { flex: none; margin-top: .1rem; }
+.form__hint a { color: var(--azure); border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+.form__hint a:hover, .form__hint a:active { color: var(--ink); }
+.form-card__alt { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 .form__status { font-size: .88rem; min-height: 1.2em; color: var(--azure); }
 .form__status.is-error { color: #A22C21; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

@@ -190,6 +190,53 @@ const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').mat
   });
 })();
 
+/* -------------------------------------------------- tracking → WhatsApp */
+/* Same no-backend pattern as the enquiry form: the message is composed
+   here and sent by the visitor from their own WhatsApp. */
+(() => {
+  const form = document.getElementById('tracking-form');
+  if (!form) return;
+
+  const status = document.getElementById('tracking-status');
+
+  const say = (msg, isError = false) => {
+    if (!status) return;
+    status.textContent = msg;
+    status.classList.toggle('is-error', isError);
+  };
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // honeypot: a real person never fills this
+    if (form.website.value.trim()) return;
+
+    const ref = form.ref.value.trim();
+    const name = form.name.value.trim();
+    const phone = form.phone.value.trim();
+    const notes = form.notes.value.trim();
+
+    if (!ref || !name) {
+      say('Please add your name and the shipment reference.', true);
+      (!ref ? form.ref : form.name).focus();
+      return;
+    }
+
+    const lines = [
+      `Hello RNR Forwarding, please send me a status update.`,
+      ``,
+      `Reference: ${ref}`,
+      `Name: ${name}`,
+      phone ? `Phone: ${phone}` : null,
+      notes ? `Notes: ${notes}` : null,
+    ];
+
+    const url = `https://wa.me/${RNR.phone}?text=${encodeURIComponent(lines.filter((l) => l !== null).join('\n'))}`;
+    window.open(url, '_blank', 'noopener');
+    say('Opening WhatsApp with your reference filled in. Send the message and the desk will reply from there.');
+  });
+})();
+
 /* ------------------------------------------------------------------ year */
 (() => {
   const y = document.getElementById('year');
